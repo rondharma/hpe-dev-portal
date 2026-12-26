@@ -149,10 +149,10 @@ In Postman, open the DSCC API environment associated with the GreenLake API for 
 
 Add the following variables:
 
-| **Variables**  | **Value**                            | **Description**                                                   |
-| -------------- | ------------------------------------ | ----------------------------------------------------------------- |
-| `oldUrl`       | `https://us1.data.greenlake.hpe.com` | Base URL for the task management REST API                         |
-| `taskId`       | Leave empty initially                | Stores the Task ID returned by an asynchronous REST API operation |
+| **Variables** | **Value**                            | **Description**                                                   |
+| ------------- | ------------------------------------ | ----------------------------------------------------------------- |
+| `oldUrl`      | `https://us1.data.greenlake.hpe.com` | Base URL for the task management REST API                         |
+| `taskId`      | Leave empty initially                | Stores the Task ID returned by an asynchronous REST API operation |
 
 **IMPORTANT:** Verify that the `oldUrl` endpoint is reachable from your Postman desktop using the connectivity validation techniques described in Part 1 of this blog series.
 
@@ -234,7 +234,7 @@ Once these requests are configured, you can monitor asynchronous operations usin
 
 With these additional REST API requests configured, Postman can be used to submit asynchronous X10000 management operations and monitor their execution.
 
-## Now I are ready to use GreenLake object storage API
+## Now you are ready to use GreenLake object storage API
 
 ### CASE1: Create a Bucket and Configure the Required Policy
 
@@ -490,18 +490,21 @@ an S3 bucket on HPE Alletra Storage MP X10000.
 As shown in the Figure 13, the Object Storage API includes a GET performance-history request that retrieves historical performance metrics for a selected S3 bucket.
 
 Follow these steps:
+
 1. In Postman, expand the object-storage collection and navigate to v1 → devtype7-storage-systems → {systemId} → buckets → {bucketId} → performance-history.
 2. Select the GET request to retrieve bucket performance history.
 3. Under Path Variables, specify the following values:
+
    * `systemId`: Use the previously configured `{{X10KId}}` environment variable.
    * `bucketId`: Use the previously configured `{{BucketId}}` environment variable.
 4. Under Params, configure the performance history query:
+
    * `range:` Specify the start and end times for the historical data.
-   
+
      Using the epoch time converter, determine the range of the window of time that you will need to analyze. This example use time windows between:
+
      * Friday, December 18, 2026 at 9:42:00 PM
      * Friday, December 18, 2026 at 10:42:00 PM
-
    * `time-interval-min:` Enter 60 to retrieve performance measurements at hourly intervals.
 5. Click `Send` to execute the API request.
 
@@ -512,6 +515,7 @@ A successful request returns HTTP 200 OK, with performance information presented
 **Figure 13.** Historical performance metrics for S3 API
 
 The JSON response includes three categories of historical performance metrics:
+
 1. **`S3 Requests (s3Requests)`**: Provides information about S3 operations, including `PUT, GET, LIST, DELETE, HEAD, and multipart uploads`. These metrics help administrators understand how applications access and interact with stored objects.
 2. **`Service Time (serviceTime)`**: Provides service-time measurements for S3 operations, helping administrators examine request processing behavior and investigate changes in workload performance.
 3. **`Bandwidth (bandwidth)`**: Reports read and write bandwidth, providing visibility into data transfer activity during the selected period.
