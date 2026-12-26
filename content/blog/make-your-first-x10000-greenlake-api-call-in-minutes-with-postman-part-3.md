@@ -261,7 +261,7 @@ The API supports [filtering, sorting, and pagination](https://developer.greenlak
 
 **Figure 4.** Discovering existing X10000 file shares using the GET REST API.
 
-The Id for the newly created file system is shown at the third line from as highlighted in **Figure 4**. This File share ID would be referenced for CASE no 3 below.
+The file-share `Id` for the newly created file system is shown at the third line from as highlighted in **Figure 4**. This File share ID would be referenced for CASE no 3 below.
 
 ### CASE 3: Delete an Existing File Share
 
