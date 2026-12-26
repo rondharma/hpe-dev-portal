@@ -50,19 +50,19 @@ thead tr:first-child td {
 
 /* All list item */
 li {
-   font-size: 18px !important;
+   font-size: 21px !important;
    line-height: 1.4;
    max-width: none;
 }
 
 /* Make numbered list font of 18 pt */
 ol li{
- font-size:18px !important;
+ font-size:21px !important;
 }
 
 /* Make bulleted list font of 18 pt */
 ul li{
- font-size:18px !important;
+ font-size:21px !important;
 }
 
 /* Make hyperlinks match surrounding text */
