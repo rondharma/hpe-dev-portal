@@ -283,7 +283,7 @@ Before executing this operation:
 
 **Figure 5.** Deleting an X10000 file share using the DELETE REST API.
 
-## Case 4: Obtain the capacity history from a known file system
+### Case 4: Obtain the capacity history from a known file system
 
 To retrieve historical capacity metrics for a file share, you must first identify its associated File System ID. A file share provides network access to files and directories, while the underlying file system manages how the data is stored and organized.
 
