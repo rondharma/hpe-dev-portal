@@ -218,7 +218,7 @@ To verify completion:
 2. Retrieve the `task URI` from the response's Location header.
 3. Use the task monitoring REST API configured in Part 2, where applicable.
 4. Verify that the operation completed successfully.
-5. Execute the `GET` File Shares request to confirm that the new share exists.
+5. Proceed to Case 2 to discover the newly created file share.
 
 ![Create NFS](/img/post-body-to-create-a-file-share.png "Creating an NFS file share using POST REST API")
 
@@ -277,7 +277,8 @@ Before executing this operation:
 2. Verify that no applications or clients depend on the share.
 3. Execute the `DELETE` request.
 4. Monitor the operation if it is asynchronous.
-5. Proceed to CASE 2 to discover the newly created file-share.
+
+
 
 ![Discovering File Shares](/img/post-delete-of-the-existing-filesystemid.png " X10000 File share discovery")
 
