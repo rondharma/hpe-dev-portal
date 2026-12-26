@@ -149,7 +149,7 @@ In the COLLECTIONS panel:
 3. Left-click and drag the File Storage folder into the existing GreenLake API for Data Services collection configured in Part 1.
 4. Verify that the imported requests inherit the OAuth 2.0 authentication settings from the parent collection.
 
-**Note:** The published v1alpha1 File Storage API specification lists service endpoints under us1.data.cloud.hpe.com, eu1.data.cloud.hpe.com, and jp1.data.cloud.hpe.com. Ensure the imported requests use the appropriate endpoint for your environment rather than assuming the Object Storage API base URL applies, please refer to [Storage API definition](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public/openapi/file-storage-public-v1alpha1/file-storage-api/file-shares).
+
 
 ![move file storage up](/img/move-and-drop-file-storage-under-current-collections.png "Figure 1. Import the file storage REST API json to the current Collections")
 
@@ -238,11 +238,11 @@ To perform further operation on the newly created File Share, you will need to f
 
 In Postman find this API by browsing from file-storage folder -> v1alpha1 -> devtype7-storage-systems -> {systemId} -> file-shares. Highlight it by left clicking in order to configure the following parameters:
 
-| **Parameter**    | **Example value**                                                  | **Description**                                          |
-| ---------------- | ------------------------------------------------------------------ | -------------------------------------------------------- |
-| `systemId`       | `X10000 Serial Number`                                        | Identifies the storage system                            |
-| `select`         | `id,path,state,ipRestricted,protocol,endPoint,SystemId,fileSystem` | List of fields for display                               |
-| `filter`         | `filesystem.name eq dfs-rrd-share`                                 | sort the response based on field path in ascending order |
+| **Parameter** | **Example value**                                                  | **Description**                                          |
+| ------------- | ------------------------------------------------------------------ | -------------------------------------------------------- |
+| `systemId`    | `X10000 Serial Number`                                             | Identifies the storage system                            |
+| `select`      | `id,path,state,ipRestricted,protocol,endPoint,SystemId,fileSystem` | List of fields for display                               |
+| `filter`      | `filesystem.name eq dfs-rrd-share`                                 | sort the response based on field path in ascending order |
 
 Click `Send` to execute the request.
 
