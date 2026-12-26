@@ -219,7 +219,7 @@ This API request retrieves information about the specified task, allowing you to
 
 **Figure 4.** Specific Task Request
 
-### Step 5: Monitor Asynchronous REST API Operations
+#### Step 5: Monitor Asynchronous REST API Operations
 
 Once these requests are configured, you can monitor asynchronous operations using the following workflow:
 
