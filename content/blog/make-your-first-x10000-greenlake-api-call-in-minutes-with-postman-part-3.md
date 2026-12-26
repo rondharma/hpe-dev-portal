@@ -214,11 +214,11 @@ File share creation is an asynchronous operation, which requires a special REST 
 
 To verify completion:
 
-1. Execute the POST request.
-2. Retrieve the task URI from the response's Location header.
+1. Execute the `POST` request.
+2. Retrieve the `task URI` from the response's Location header.
 3. Use the task monitoring REST API configured in Part 2, where applicable.
 4. Verify that the operation completed successfully.
-5. Execute the GET File Shares request to confirm that the new share exists.
+5. Execute the `GET` File Shares request to confirm that the new share exists.
 
 ![Create NFS](/img/post-body-to-create-a-file-share.png "Creating an NFS file share using POST REST API")
 
@@ -255,7 +255,7 @@ The response includes information about existing file shares, such as:
 * Associated filesystem
 * Client access configuration
 
-The API supports (filtering, sorting, and pagination)[https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public/openapi/file-storage-public-v1alpha1/file-storage-api/file-shares/devicetype7fileshareslistbysystemid] to help administrators locate specific file shares.
+The API supports [filtering, sorting, and pagination](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public/openapi/file-storage-public-v1alpha1/file-storage-api/file-shares/devicetype7fileshareslistbysystemid) to help administrators locate a specific file share.
 
 ![Discovering File Shares](/img/get-to-discover-file-id-of-newly-created-fileshare.png "Figure 4. X10000 File share discovery")
 
@@ -265,7 +265,7 @@ The Id for the newly created file system is shown at the third line from as high
 
 ### CASE 3: Delete an Existing File Share
 
-When a file share is no longer required, administrators can remove its share configuration using the DELETE operation. This operation can only be performed when there is no contents under the deleted file-share. This DELETE API is available under file-storage -> v1alpha1 -> devtype7-storage-systems -> {systemId} -> file-shares -> {filesShareId}
+When a file share is no longer required, administrators can remove its share configuration using the `DELETE` operation. This operation can only be performed when there is no contents under the deleted file-share. This DELETE API is available under file-storage -> v1alpha1 -> devtype7-storage-systems -> {systemId} -> file-shares -> {filesShareId}
 
 **Method:** `DELETE`
 
@@ -275,9 +275,9 @@ Before executing this operation:
 
 1. Confirm that the correct file share has been selected.
 2. Verify that no applications or clients depend on the share.
-3. Execute the DELETE request.
+3. Execute the `DELETE` request.
 4. Monitor the operation if it is asynchronous.
-5. Execute GET File Shares to confirm that the share has been removed.
+5. Execute `GET` File Shares to confirm that the share has been removed.
 
 ![Discovering File Shares](/img/post-delete-of-the-existing-filesystemid.png " X10000 File share discovery")
 
