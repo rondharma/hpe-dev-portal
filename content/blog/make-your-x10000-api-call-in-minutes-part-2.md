@@ -211,7 +211,7 @@ In the Params tab, configure the following path variable:
 | ------- | ------------ | ------------------------------------------------------- |
 | `id`    | `{{taskId}}` | Task ID returned by the asynchronous REST API Operation |
 
-Postman will substitute the {{taskId}} environment variable when executing the request.
+Postman will substitute the `{{taskId}}` environment variable when executing the request.
 
 This API request retrieves information about the specified task, allowing you to determine its execution status.
 
