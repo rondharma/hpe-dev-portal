@@ -306,6 +306,7 @@ The `GET` File Share REST API operation returns information about the file share
 | Access       | Local or remote, depending on implementation                 | Primarily network-based                                               |
 | Relationship | Can contain multiple directories                             | Can expose a file system or a directory within it                     |
 
+
 ![](/img/get-file-system-id-using-the-name-for-the-filesystems-metric.png)
 
 **Figure 6.** Using GET file-share to obtain the filesystem iD
