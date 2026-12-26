@@ -236,7 +236,7 @@ With these additional REST API requests configured, Postman can be used to submi
 
 ## Now you are ready to use GreenLake object storage API
 
-### CASE1: Create a Bucket and Configure the Required Policy
+### CASE 1: Create a Bucket and Configure the Required Policy
 
 To create a new bucket on the HPE Alletra Storage MP X10000, use the following POST REST API request: 
 
