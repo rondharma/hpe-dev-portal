@@ -543,4 +543,4 @@ interface for managing object storage resources.
 For managed service providers operating multiple X10000 systems, these capabilities can help automate repetitive administrative tasks, improve operational consistency, and integrate storage management into existing automation and monitoring workflows.
 And I've only scratched the surface of what HPE GreenLake REST APIs can do.
 
-In future articles, I'll explore additional APIs for monitoring storage capacity, managing storage resources, and extending automation across HPE infrastructure services.
+In future articles, I'll explore additional APIs for managing storage resources for X10000 fileshare, and extending monitoring API for X10000 filesystem.
