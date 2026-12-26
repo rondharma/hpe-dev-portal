@@ -255,7 +255,7 @@ The response includes information about existing file shares, such as:
 * Associated filesystem
 * Client access configuration
 
-The API supports filtering, sorting, and pagination to help administrators locate specific file shares. \[developer....ke.hpe.com]
+The API supports (filtering, sorting, and pagination)[https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public/openapi/file-storage-public-v1alpha1/file-storage-api/file-shares/devicetype7fileshareslistbysystemid] to help administrators locate specific file shares.
 
 ![Discovering File Shares](/img/get-to-discover-file-id-of-newly-created-fileshare.png "Figure 4. X10000 File share discovery")
 
