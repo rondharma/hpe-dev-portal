@@ -95,19 +95,22 @@ figcaption {
 
 This third article builds on the authentication and API discovery workflow introduced in [Part 1](https://developer.hpe.com/blog/make-your-first-x10000-api-call-in-minutes-with-postman-and-hpe-greenlake-part-1/) and the object storage management examples in [Part 2](https://deploy-preview-3453--hpe-dev-portal.netlify.app/blog/make-your-x10000-api-call-in-minutes-part-2/).
 
-This time, we'll focus on automating file storage management, including creating and managing NFS file shares through the HPE GreenLake File Storage REST API.
-The goal is to keep the same practical approach: use Postman to explore, execute, and validate REST API operations without writing automation code.
+In Part 3, we'll explore how to manage NFS file shares on HPE Alletra Storage MP X10000 using HPE GreenLake File Storage REST APIs.
+
+As in the previous articles, we'll use Postman to execute and validate REST API requests without writing automation code.
 
 ### Introduction
 
-In the first two articles of this blog series, we explored how GreenLake REST APIs simplify the management of HPE Alletra Storage MP X10000.
+In the first two articles of this series, we explored how HPE GreenLake REST APIs simplify the management of HPE Alletra Storage MP X10000:
 
 * [Part 1](https://developer.hpe.com/blog/make-your-first-x10000-api-call-in-minutes-with-postman-and-hpe-greenlake-part-1/): Authentication and Your First API Calls demonstrated how to configure Postman, authenticate with HPE GreenLake, and execute REST API requests.
 * [Part 2](https://deploy-preview-3453--hpe-dev-portal.netlify.app/blog/make-your-x10000-api-call-in-minutes-part-2/): Object Storage Management focused on creating S3 buckets, configuring access policies, creating IAM users, and monitoring asynchronous operations.
 
-In this third of three blog post series , I'll explore the GreenLake File Storage REST API to manage NFS file shares on X10000. As of this writing, X10000 supports NFSv4.1 for file storage access. For additional information about supported protocols and file storage capabilities, refer to [HPE support website](https://support.hpe.com/km/document/sd00003450en_us/page/GUID-1C7C1664-808D-4F3C-B681-70A31D583589.html).
+In this third article, we'll focus on managing file storage resources through the HPE GreenLake File Storage REST API. 
 
-File storage provisioning is an important part of deploying enterprise applications, particularly for environments requiring shared access to data across multiple client servers. 
+At the time of writing, X10000 supports NFSv4.1 for file storage access. For more information about supported protocols and capabilities, refer to the [HPE support website](https://support.hpe.com/km/document/sd00003450en_us/page/GUID-1C7C1664-808D-4F3C-B681-70A31D583589.html).
+
+File storage provisioning is an important part of deploying enterprise applications, particularly when multiple servers require shared access to data. Automating these operations helps administrators and managed service providers provision and manage file storage consistently across X10000 systems. 
 
 Automating these operations allows administrators and Managed Service Providers (MSPs) to provision file storage consistently across their X10000 systems.
 
