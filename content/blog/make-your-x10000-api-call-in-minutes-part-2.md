@@ -476,7 +476,7 @@ This capability is particularly useful for Managed Service Providers (MSPs) mana
 
 **Figure 12.** Creating S3 IAM user and obtaining the secret Key
 
-After creating an S3 IAM user, the REST API returns its associated secretKey in the JSON response body. This enables automated provisioning workflows to capture the credential and securely transfer it to a secrets management platform for use by authorized applications.
+After creating an S3 IAM user, the REST API returns its associated `secretKey` in the JSON response body. This enables automated provisioning workflows to capture the credential and securely transfer it to a secrets management platform for use by authorized applications.
 
 #### CASE 4: Retrieve performance metrics for X10000
 
@@ -487,7 +487,7 @@ GreenLake REST APIs provide access to historical bucket performance metrics, ena
 In this final example, I'll use Postman to retrieve historical performance information for 
 an S3 bucket on HPE Alletra Storage MP X10000.
 
-As shown in the Figure 13, the Object Storage API includes a GET performance-history request that retrieves historical performance metrics for a selected S3 bucket.
+As shown in the **Figure 13**, the Object Storage API includes a `GET` performance-history request that retrieves historical performance metrics for a selected S3 bucket.
 
 Follow these steps:
 
