@@ -202,7 +202,7 @@ For this example, we'll create a new file-share with name: `dfs-share-rrd`
 3. Choose `JSON` as the content type.
 4. Populate the request body using the properties defined in the imported API specification.
 5. Specify the filesystem name and authorized NFS clients.
-6. Click **Send** as shown in Figure 2.
+6. Click `Send` as shown in **Figure 2**.
 
 #### Verifying File Share Creation
 
