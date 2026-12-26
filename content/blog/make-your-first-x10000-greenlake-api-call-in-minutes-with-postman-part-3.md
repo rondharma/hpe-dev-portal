@@ -208,7 +208,7 @@ For this example, I'll create a new file-share with name: `dfs-share-rrd`
 
 File share creation is an asynchronous operation, which requires a special REST API that is introduced in the Part 2 of this series of blog postings. 
 
-**method:**  'GET`
+**Method:** `GET`
 
 **Request URL:** `{{oldUrl}}/api/v1/tasks/:id`
 
@@ -287,11 +287,11 @@ Before executing this operation:
 
 To retrieve historical capacity metrics for a file share, you must first identify its associated File System ID. A file share provides network access to files and directories, while the underlying file system manages how the data is stored and organized.
 
-The GET File Share REST API operation returns information about the file share, including its associated File System ID.
+The `GET` File Share REST API operation returns information about the file share, including its associated File System ID.
 
 #### Follow these steps to retrieve historical capacity metrics:
 
-1. **Identify the File System ID:** Use the same GET File Share REST API operation demonstrated earlier to retrieve the File System ID associated with the created file share.
+1. **Identify the File System ID:** Use the same `GET` File Share REST API operation demonstrated earlier to retrieve the File System ID associated with the created file share.
 2. **Retrieve capacity metrics:** Use the File System ID, along with the required System ID, to query the REST API for historical capacity metrics.
 3. **Review capacity history:** Examine the returned metrics to understand how the file system's consumed capacity has changed over time, as shown in **Figure 7**.
 
