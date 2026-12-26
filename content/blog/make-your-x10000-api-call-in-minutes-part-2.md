@@ -492,7 +492,7 @@ As shown in the **Figure 13**, the Object Storage API includes a `GET` performan
 Follow these steps:
 
 1. In Postman, expand the object-storage collection and navigate to v1 → devtype7-storage-systems → {systemId} → buckets → {bucketId} → performance-history.
-2. Select the GET request to retrieve bucket performance history.
+2. Select the `GET` request to retrieve bucket performance history.
 3. Under Path Variables, specify the following values:
 
    * `systemId`: Use the previously configured `{{X10KId}}` environment variable.
