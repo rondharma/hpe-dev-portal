@@ -508,7 +508,7 @@ Follow these steps:
    * `time-interval-min:` Enter 60 to retrieve performance measurements at hourly intervals.
 5. Click `Send` to execute the API request.
 
-A successful request returns HTTP 200 OK, with performance information presented in JSON format.
+A successful request returns `HTTP 200 OK`, with performance information presented in JSON format.
 
 ![Body json for access policy](/img/bucket-performance-history.png "Figure 13. Performance History metrics")
 
