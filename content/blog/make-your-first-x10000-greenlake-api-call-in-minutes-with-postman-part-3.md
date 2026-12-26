@@ -91,7 +91,7 @@ figcaption {
 }
 </style>
 
-## Part 3: Managing HPE Alletra Storage MP X10000 File Storage with Postman and HPE GreenLake REST APIs
+## Part 3: REST API calls for HPE Alletra Storage MP X10000 File Storage
 
 This third article builds on the authentication and API discovery workflow introduced in [Part 1](https://developer.hpe.com/blog/make-your-first-x10000-api-call-in-minutes-with-postman-and-hpe-greenlake-part-1/) and the object storage management examples in [Part 2](https://deploy-preview-3453--hpe-dev-portal.netlify.app/blog/make-your-x10000-api-call-in-minutes-part-2/).
 
