@@ -251,7 +251,7 @@ Where:
 
 The request body uses JSON to define the bucket's configuration, including compression, capacity quotas, object locking, versioning, and event notifications.
 
-Figure 10 illustrates the JSON request body used to create a bucket with the required settings. The following table summarizes the key configuration parameters and their purposes.
+**Figure 5** illustrates the JSON request body used to create a bucket with the required settings. The following table summarizes the key configuration parameters and their purposes.
 
 | **Key**                   | **Value**                                | **Description**                                                                                          |
 | ------------------------- | ---------------------------------------- | -------------------------------------------------------------------------------------------------------- |
