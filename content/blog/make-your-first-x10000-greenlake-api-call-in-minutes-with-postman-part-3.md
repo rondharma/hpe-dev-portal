@@ -110,18 +110,17 @@ In this third article, we'll focus on managing file storage resources through th
 
 At the time of writing, X10000 supports NFSv4.1 for file storage access. For more information about supported protocols and capabilities, refer to the [HPE support website](https://support.hpe.com/km/document/sd00003450en_us/page/GUID-1C7C1664-808D-4F3C-B681-70A31D583589.html).
 
-File storage provisioning is an important part of deploying enterprise applications, particularly when multiple servers require shared access to data. Automating these operations helps administrators and managed service providers provision and manage file storage consistently across X10000 systems. 
+File storage provisioning is an important part of deploying enterprise applications, particularly when multiple client servers require shared access to data. Automating these operations helps administrators and managed service providers provision and manage file storage consistently across X10000 systems. 
 
 Automating these operations allows administrators and Managed Service Providers (MSPs) to provision file storage consistently across their X10000 systems.
 
 Using Postman, I'll demonstrate how to:
-
-1. Import the File Storage REST API into the existing Postman collection.
-2. Discover existing file shares and their configurations.
-3. Create NFS file shares with client access restrictions.
-4. Monitor asynchronous operations to verify successful provisioning.
-5. Retrieve and modify file share configurations using REST APIs.
-6. Delete file shares when they are no longer required.
+1. Import the File Storage REST API specification into an existing Postman collection.
+2. Create an NFS file share with configurable client access and capacity limits.
+3. Monitor asynchronous operations to verify successful provisioning.
+4. Discover existing file shares and retrieve their unique identifiers.
+5. Delete file shares that are no longer required.
+6. Retrieve historical file system capacity metrics.
 
 These examples provide a practical foundation for automating X10000 file storage provisioning and management.
 
@@ -134,7 +133,8 @@ I'll reuse the Postman environment and authentication configuration established 
 1. Navigate to the HPE GreenLake [File Storage REST API documentation](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public/openapi/file-storage-public-v1alpha1/file-storage-api).
 2. Download the OpenAPI specification in JSON format.
 3. Save the JSON file locally.
-   The specification defines the available File Storage REST API operations, including their endpoints, request parameters, and response structures.
+
+The OpenAPI specification describes the available REST API operations, including their endpoints, request parameters, and response structures.
 
 #### Step 2: Import the API into Postman
 
