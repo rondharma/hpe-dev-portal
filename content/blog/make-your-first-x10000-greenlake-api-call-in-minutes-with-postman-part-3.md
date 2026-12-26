@@ -277,7 +277,7 @@ Before executing this operation:
 2. Verify that no applications or clients depend on the share.
 3. Execute the `DELETE` request.
 4. Monitor the operation if it is asynchronous.
-5. Execute `GET` File Shares to confirm that the share has been removed.
+5. Proceed to CASE 2 to discover the newly created file-share.
 
 ![Discovering File Shares](/img/post-delete-of-the-existing-filesystemid.png " X10000 File share discovery")
 
