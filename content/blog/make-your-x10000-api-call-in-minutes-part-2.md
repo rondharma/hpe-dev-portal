@@ -429,11 +429,10 @@ When creating access policies for X10000, pay attention to the following differe
 
     In the X10000 policy behavior described here, this resource specification represents access to:
 
-```
+     ```
      arn:aws:s3:::bucket-a/
-
      arn:aws:s3:::bucket-a/*
-```
+     ```
 
 This simplifies policy configuration by avoiding the need to explicitly list separate bucket and object resource patterns.
 
