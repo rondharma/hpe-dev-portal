@@ -98,8 +98,6 @@ This third article builds on the authentication and API discovery workflow intro
 This time, we'll focus on automating file storage management, including creating and managing NFS file shares through the HPE GreenLake File Storage REST API.
 The goal is to keep the same practical approach: use Postman to explore, execute, and validate REST API operations without writing automation code.
 
-## Part 3: Creating and Managing X10000 File Shares Using REST APIs
-
 ### Introduction
 
 In the first two articles of this blog series, we explored how GreenLake REST APIs simplify the management of HPE Alletra Storage MP X10000.
