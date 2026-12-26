@@ -276,7 +276,7 @@ Before executing this operation:
 1. Confirm that the correct file share has been selected.
 2. Verify that no applications or clients depend on the share.
 3. Execute the `DELETE` request.
-4. Monitor the operation if it is asynchronous.
+4. Monitor the operation using the `Get task` because this is asynchronous request.
 5. To validate that this file share deleted, execute the Get file shares to list the currently available file shares.
 
 ![Discovering File Shares](/img/post-delete-of-the-existing-filesystemid.png " X10000 File share discovery")
