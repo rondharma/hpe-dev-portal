@@ -105,13 +105,13 @@ In the first two articles of this blog series, we explored how GreenLake REST AP
 * [Part 1](https://developer.hpe.com/blog/make-your-first-x10000-api-call-in-minutes-with-postman-and-hpe-greenlake-part-1/): Authentication and Your First API Calls demonstrated how to configure Postman, authenticate with HPE GreenLake, and execute REST API requests.
 * [Part 2](https://deploy-preview-3453--hpe-dev-portal.netlify.app/blog/make-your-x10000-api-call-in-minutes-part-2/): Object Storage Management focused on creating S3 buckets, configuring access policies, creating IAM users, and monitoring asynchronous operations.
 
-In this third of three blog post series , we'll explore the GreenLake File Storage REST API to manage NFS file shares on X10000. As of this writing, X10000 supports NFSv4.1 for file storage access. For additional information about supported protocols and file storage capabilities, refer to [HPE support website](https://support.hpe.com/km/document/sd00003450en_us/page/GUID-1C7C1664-808D-4F3C-B681-70A31D583589.html).
+In this third of three blog post series , I'll explore the GreenLake File Storage REST API to manage NFS file shares on X10000. As of this writing, X10000 supports NFSv4.1 for file storage access. For additional information about supported protocols and file storage capabilities, refer to [HPE support website](https://support.hpe.com/km/document/sd00003450en_us/page/GUID-1C7C1664-808D-4F3C-B681-70A31D583589.html).
 
 File storage provisioning is an important part of deploying enterprise applications, particularly for environments requiring shared access to data across multiple client servers. 
 
 Automating these operations allows administrators and Managed Service Providers (MSPs) to provision file storage consistently across their X10000 systems.
 
-Using Postman, we'll demonstrate how to:
+Using Postman, I'll demonstrate how to:
 
 1. Import the File Storage REST API into the existing Postman collection.
 2. Discover existing file shares and their configurations.
@@ -193,7 +193,7 @@ The File Storage REST API provides a POST operation for creating file shares.
 * The published API schema requires filesystemName and supports an accessClients array for specifying a number of clients that can access the share.
 * The client access configuration accepts IP addresses, hostnames, and supported wildcard patterns.
 
-For this example, we'll create a new file-share with name: `dfs-share-rrd`
+For this example, I'll create a new file-share with name: `dfs-share-rrd`
 
 #### In Postman:
 
@@ -259,9 +259,9 @@ The API supports filtering, sorting, and pagination to help administrators locat
 
 ![Discovering File Shares](/img/get-to-discover-file-id-of-newly-created-fileshare.png "Figure 4. X10000 File share discovery")
 
-Figure 4: Discovering existing X10000 file shares using the GET REST API.
+**Figure 4.** Discovering existing X10000 file shares using the GET REST API.
 
-The Id for the newly created file system is shown at the third line from as highlighted in Figure 4. This File share ID would be referenced for CASE no 3 below.
+The Id for the newly created file system is shown at the third line from as highlighted in **Figure 4**. This File share ID would be referenced for CASE no 3 below.
 
 ### CASE 3: Delete an Existing File Share
 
@@ -281,7 +281,7 @@ Before executing this operation:
 
 ![Discovering File Shares](/img/post-delete-of-the-existing-filesystemid.png " X10000 File share discovery")
 
-Figure 5: Deleting an X10000 file share using the DELETE REST API.
+**Figure 5.** Deleting an X10000 file share using the DELETE REST API.
 
 ## Case 4: Obtain the capacity history from a known file system
 
@@ -293,7 +293,7 @@ The GET File Share REST API operation returns information about the file share, 
 
 1. **Identify the File System ID:** Use the same GET File Share REST API operation demonstrated earlier to retrieve the File System ID associated with the created file share.
 2. **Retrieve capacity metrics:** Use the File System ID, along with the required System ID, to query the REST API for historical capacity metrics.
-3. **Review capacity history:** Examine the returned metrics to understand how the file system's consumed capacity has changed over time, as shown in Figure X.
+3. **Review capacity history:** Examine the returned metrics to understand how the file system's consumed capacity has changed over time, as shown in **Figure 7**.
 
 #### File Share vs File System
 
@@ -308,16 +308,16 @@ The GET File Share REST API operation returns information about the file share, 
 
 ![](/img/get-file-system-id-using-the-name-for-the-filesystems-metric.png)
 
-Figure 6. Using GET file-share to obtain the filesystem iD
+**Figure 6.** Using GET file-share to obtain the filesystem iD
 
 ![](/img/get-capacity-history-from-a-filesystem.png)
 
-Figure 7.  Using the GET file system capacity metrix history using the filesystem Id associated with a file-share
+**Figure 7.**  Using the GET file system capacity metrix history using the filesystem Id associated with a file-share
 
 ## Conclusion
 
-In Part 3 of this blog series, we explored how to use HPE GreenLake REST APIs with Postman to manage file shares and retrieve historical file system capacity metrics for HPE Alletra Storage MP X10000.
+In Part 3 of this blog series, we explored how to use HPE GreenLake REST APIs with Postman to manage file shares and retrieve historical filesystem capacity metrics for HPE Alletra Storage MP X10000.
 
-Through practical examples, we demonstrated how to create and discover file shares, identify their associated file systems, and retrieve historical capacity information. These operations illustrate how REST APIs simplify storage management and provide programmatic access to valuable operational data.
+Through practical examples, I demonstrated how to create and discover file shares, identify their associated file systems, and retrieve historical capacity information. These operations illustrate how REST APIs simplify storage management and provide programmatic access to valuable operational data.
 
 By building on the authentication and API configuration established in earlier articles, you can extend these examples to automate storage provisioning, monitor capacity utilization, and integrate storage management into your existing workflows.
