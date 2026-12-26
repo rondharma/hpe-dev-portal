@@ -208,7 +208,7 @@ For this example, we'll create a new file-share with name: `dfs-share-rrd`
 
 File share creation is an asynchronous operation, which requires a special REST API that is introduced in the Part 2 of this series of blog postings. 
 
-**method**  'GET`
+**method:**  'GET`
 
 **URL:** `{{oldUrl}}/api/v1/tasks/:id`
 
