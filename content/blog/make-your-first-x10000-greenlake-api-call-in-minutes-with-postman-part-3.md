@@ -161,9 +161,9 @@ One of the most common file storage administration tasks is provisioning an NFS 
 
 The File Storage REST API provides a POST operation for creating file shares.
 
-**Method: `POST`**
+**Method:** `POST`
 
-**Request URL: `{{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares`**
+**Request URL:** `{{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares`
 
 #### Configuring the Request Body
 
