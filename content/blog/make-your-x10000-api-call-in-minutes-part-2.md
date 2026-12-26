@@ -460,7 +460,7 @@ The policy also includes s3:ListMultipartUploadParts, which is a multipart-uploa
 
 **Figure 11.** The system Id for X10000 for access policy creation
 
-Once created, this access policy can be associated with the appropriate IAM user or group to control access to X10000 S3 resources. The response indicated that this access policy creation was accepted, please use the GET tasks for given {{TaskId}}.
+Once created, this access policy can be associated with the appropriate IAM user or group to control access to X10000 S3 resources. The response indicated that this access policy creation was accepted, please use the `GET` tasks for given `{{TaskId}}`.
 
 ### CASE 3: Create IAM S3 user for X10000 S3 access
 
