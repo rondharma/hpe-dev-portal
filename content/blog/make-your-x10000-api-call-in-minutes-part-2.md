@@ -431,6 +431,7 @@ When creating access policies for X10000, pay attention to the following differe
 
 ```
      arn:aws:s3:::bucket-a/
+
      arn:aws:s3:::bucket-a/*
 ```
 
