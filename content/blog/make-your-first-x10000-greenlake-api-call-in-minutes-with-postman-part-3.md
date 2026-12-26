@@ -238,11 +238,11 @@ To perform further operation on the newly created File Share, you will need to f
 
 In Postman find this API by browsing from file-storage folder -> v1alpha1 -> devtype7-storage-systems -> {systemId} -> file-shares. Highlight it by left clicking in order to configure the following parameters:
 
-| **Parameter** | **Example value**                                                  | **Description**                                          |
-| ------------- | ------------------------------------------------------------------ | -------------------------------------------------------- |
-| `systemId`    | `X10000 Serial Number`                                             | Identifies the storage system                            |
-| `select`      | `id,path,state,ipRestricted,protocol,endPoint,SystemId,fileSystem` | List of fields for display                               |
-| `filter`      | `filesystem.name eq dfs-rrd-share`                                 | sort the response based on field path in ascending order |
+| **Parameter**   | **Example value**                                                  | **Description**                                          |
+| --------------- | ------------------------------------------------------------------ | -------------------------------------------------------- |
+| `systemId`      | `X10000 Serial Number`                                             | Identifies the storage system                            |
+| `select`        | `id,path,state,ipRestricted,protocol,endPoint,SystemId,fileSystem` | List of fields for display                               |
+| `filter`        | `filesystem.name eq dfs-rrd-share`                                 | sort the response based on field path in ascending order |
 
 Click `Send` to execute the request.
 
