@@ -222,11 +222,11 @@ To verify completion:
 
 ![Create NFS](/img/post-body-to-create-a-file-share.png "Creating an NFS file share using POST REST API")
 
-Figure 2: Creating an NFS file share using the POST REST API.
+**Figure 2.** Creating an NFS file share using the POST REST API.
 
 ![Status check for NFS creation](/img/get-task-api-for-post-create-nfs-share-status.png "Task to validate completion of NFS creation")
 
-Figure 3: Monitoring the asynchronous file share creation task.
+**Figure 3.** Monitoring the asynchronous file share creation task.
 
 ### CASE 2: Discover The created File Share
 
