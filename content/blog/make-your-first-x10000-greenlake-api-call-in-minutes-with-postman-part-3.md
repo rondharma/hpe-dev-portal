@@ -210,7 +210,7 @@ File share creation is an asynchronous operation, which requires a special REST 
 
 **method:**  'GET`
 
-**URL:** `{{oldUrl}}/api/v1/tasks/:id`
+**Request URL:** `{{oldUrl}}/api/v1/tasks/:id`
 
 To verify completion:
 
@@ -232,9 +232,9 @@ To verify completion:
 
 To perform further operation on the newly created File Share, you will need to figure out the fileshare Id associated with the new File Share. The REST API required to retrieve this information is: 
 
-**Method: `GET`**
+**Method:** `GET`
 
-**Request** `URL: {{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares`
+**Request URL:** `{{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares`
 
 In Postman find this API by browsing from file-storage folder -> v1alpha1 -> devtype7-storage-systems -> {systemId} -> file-shares. Highlight it by left clicking in order to configure the following parameters:
 
