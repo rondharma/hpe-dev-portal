@@ -344,7 +344,32 @@ Figure 5 demonstrates the DELETE operation in Postman.
 
 **Figure 5.** Deleting an X10000 file share using the DELETE REST API.
 
-### Case 4: Obtain the capacity history from a known file system
+### Case 4: Retrieve Historical File System Capacity Metrics
+
+In addition to managing file shares, the HPE GreenLake REST APIs provide access to historical file system capacity information.
+
+These metrics help administrators understand storage consumption and monitor capacity utilization over time.
+
+To retrieve capacity history, you must first identify the **File System ID** associated with the file share.
+
+#### Understanding File Shares and File Systems
+
+Although file shares and file systems are closely related, they serve different purposes.
+
+* **File System:** Organizes and manages files, directories, and their underlying storage resources.
+* **File Share:** Provides network access to files and directories, typically through protocols such as NFS or SMB.
+
+For X10000, the file share provides NFS access to the associated file system.
+
+The REST APIs use different identifiers to manage these resources.
+
+| **Identifier**           |  **Purpose**                                      |
+| ------------------------ | ------------------------------------------------- |
+| File Share ID            | Identifies a file share for management operations |
+| File System ID           | Identifies the underlying file system             |
+| System ID                | Identifies the X10000 storage system              |
+
+-------------------
 
 To retrieve historical capacity metrics for a file share, you must first identify its associated File System ID. A file share provides network access to files and directories, while the underlying file system manages how the data is stored and organized.
 
