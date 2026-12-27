@@ -272,7 +272,13 @@ Select the `GET` operation and configure the required parameters.
 
 Note: The filter uses **dfs-share-rrd**, matching the file system name specified in Case 1.
 
-Click `Send` to execute the request.
+#### Retrieve the File Share ID
+
+1. Enter the target `X10000 systemId`.
+2. Configure the `select` parameter to return the required fields.
+3. Apply the `filter` parameter to locate the newly created file share.
+4. Click `Send` to execute the request.
+5. Locate the `id` field in the JSON response.
 
 The response includes information about existing file shares, such as:
 
