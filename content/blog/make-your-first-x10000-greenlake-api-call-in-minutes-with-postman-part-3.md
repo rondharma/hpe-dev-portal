@@ -151,7 +151,7 @@ To reuse the authentication configuration from Part 1:
 
 1. Locate the newly imported File Storage API collection in the Collections panel.
 2. Expand the collection to display its folders.
-3. Left-click and drag the *file-storage* folder into the existing *HPE GreenLake API for Data Services*. This collection was configured in Part 1.
+3. Left-click and drag the **file-storage** folder into the existing **HPE GreenLake API for Data Services**. This collection was configured in Part 1.
 4. Verify that the imported requests inherit the OAuth 2.0 authentication settings from the parent collection.
 
 This allows you to execute File Storage REST API requests using the authentication configuration established earlier.
@@ -164,7 +164,7 @@ This allows you to execute File Storage REST API requests using the authenticati
 
 Creating an NFS file share is a common storage administration task when applications or servers require shared access to data.
 
-The HPE GreenLake File Storage REST API provides a *POST* operation for creating file shares.
+The HPE GreenLake File Storage REST API provides a `POST` operation for creating file shares.
 
 **Method:** `POST`
 
