@@ -223,7 +223,9 @@ As shown in Figure 2, the API returns a response indicating that the file share 
 
 #### Verify File Share Creation
 
-File share creation is an asynchronous operation, which requires a special REST API that is introduced in the Part 2 of this series of blog postings. 
+File share creation is an asynchronous operation. The API accepts the request and processes it in the background.
+ 
+To verify that the operation completes successfully, we'll reuse the task monitoring REST API introduced in Part 2.
 
 **Method:** `GET`
 
