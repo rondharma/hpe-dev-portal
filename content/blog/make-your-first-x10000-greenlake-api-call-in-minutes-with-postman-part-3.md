@@ -5,6 +5,9 @@ author: Ron Dharma
 authorimage: /img/rondbust.jpg
 thumbnailimage: /img/x10000-functions.png
 disable: false
+tags:
+  - hpe-greenlake-api
+  - hpe-alletra-x10000
 ---
 <style>
 /* Base article font */
