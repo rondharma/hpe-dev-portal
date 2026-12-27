@@ -136,23 +136,25 @@ I'll reuse the Postman environment and authentication configuration established 
 
 The OpenAPI specification describes the available REST API operations, including their endpoints, request parameters, and response structures.
 
-#### Step 2: Import the API into Postman
+#### Step 2: Import the API Specification into Postman
 
 1. Open Postman.
 2. Select Import in the Collections workspace.
 3. Select the downloaded File Storage API JSON file.
-4. Complete the import to generate a collection containing the available REST API operations in a hierarchical folder.
+4. Complete the import.
 
-#### Step 3: Move the File Storage API Folder
+Postman creates a collection containing the available REST API operations, organized into folders.
 
-In the COLLECTIONS panel:
+#### Step 3: Move the File Storage API Folder into the Existing Collection
 
-1. Locate the newly imported File Storage API collection.
+To reuse the authentication configuration from Part 1:
+
+1. Locate the newly imported File Storage API collection in the Collections panel.
 2. Expand the collection to display its folders.
-3. Left-click and drag the File Storage folder into the existing GreenLake API for Data Services collection configured in Part 1.
+3. Left-click and drag the *file-storage* folder into the existing *HPE GreenLake API for Data Services*. This collection was configured in Part 1.
 4. Verify that the imported requests inherit the OAuth 2.0 authentication settings from the parent collection.
 
-
+This allows you to execute File Storage REST API requests using the authentication configuration established earlier.
 
 ![move file storage up](/img/move-and-drop-file-storage-under-current-collections.png "Figure 1. Import the file storage REST API json to the current Collections")
 
