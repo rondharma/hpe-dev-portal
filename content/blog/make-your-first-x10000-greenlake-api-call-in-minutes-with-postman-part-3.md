@@ -369,37 +369,46 @@ The REST APIs use different identifiers to manage these resources.
 | File System ID           | Identifies the underlying file system             |
 | System ID                | Identifies the X10000 storage system              |
 
--------------------
+#### Step 1: Retrieve the File System ID
 
-To retrieve historical capacity metrics for a file share, you must first identify its associated File System ID. A file share provides network access to files and directories, while the underlying file system manages how the data is stored and organized.
+Use the `GET File Shares` REST API operation demonstrated in Case 2.
 
-The `GET` File Share REST API operation returns information about the file share, including its associated File System ID.
+The response includes information about the file share and its associated file system.
 
-#### Follow these steps to retrieve historical capacity metrics:
+In Postman:
 
-1. **Identify the File System ID:** Use the same `GET` File Share REST API operation demonstrated earlier to retrieve the File System ID associated with the created file share.
-2. **Retrieve capacity metrics:** Use the File System ID, along with the required System ID, to query the REST API for historical capacity metrics.
-3. **Review capacity history:** Examine the returned metrics to understand how the file system's consumed capacity has changed over time, as shown in **Figure 7**.
+1. Select the `GET` File Shares operation.
+2. Enter the target `systemId`.
+3. Apply a filter to locate the required file share.
+4. Click `Send`.
+5. Locate the associated file system information in the JSON response.
+6. Record the `File System ID`.
 
-#### File Share vs File System
-
-| **Aspect**   | **File System**                                              | **File Share**                                                        |
-| ------------ | ------------------------------------------------------------ | --------------------------------------------------------------------- |
-| Definition   | A structure for storing and organizing files and directories | A resource that makes files and directories accessible over a network |
-| Purpose      | Manages how data is stored, organized, and accessed          | Enables clients to access shared data                                 |
-| Protocols    | Uses an underlying file system implementation                | Typically exposed through NFS or SMB                                  |
-| Examples     | XFS, ext4, ZFS                                               | NFS export, SMB share                                                 |
-| Access       | Local or remote, depending on implementation                 | Primarily network-based                                               |
-| Relationship | Can contain multiple directories                             | Can expose a file system or a directory within it                     |
-
+Figure 6 highlights the File System ID associated with the selected file share.
 
 ![](/img/get-file-system-id-using-the-name-for-the-filesystems-metric.png)
 
-**Figure 6.** Using GET file-share to obtain the filesystem iD
+**Figure 6.** Retrieving the File System ID associated with an existing file share using the GET REST API.
+
+#### Step 2: Retrieve Historical Capacity Metrics
+
+Once you have the File System ID, use the file system capacity metrics REST API to retrieve historical capacity information.
+
+In Postman:
+
+1. Locate the file system capacity metrics history GET operation.
+2. Enter the required systemId.
+3. Provide the File System ID retrieved in Step 1.
+4. Configure the time range and other required query parameters.
+5. Click Send to retrieve the historical capacity metrics.
+
+The API response provides capacity measurements that can be used to analyze storage consumption over time.
+
+Figure 7 shows an example of retrieving historical file system capacity metrics.
 
 ![](/img/get-capacity-history-from-a-filesystem.png)
 
-**Figure 7.**  Using the GET file system capacity metrix history using the filesystem Id associated with a file-share
+**Figure 7.** Retrieving historical file system capacity metrics using the File System ID associated with an existing file share.
 
 ## Conclusion
 
