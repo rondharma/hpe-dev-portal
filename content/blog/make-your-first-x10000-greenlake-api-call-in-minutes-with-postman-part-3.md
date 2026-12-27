@@ -215,6 +215,8 @@ For this example, I'll create a new file-share with name: `dfs-share-rrd`
 5. Enter the JSON request body shown above.
 6. Click Send to submit the request.
 
+As shown in Figure 2, the API returns a response indicating that the file share creation request has been accepted.
+
 ![Create NFS](/img/post-body-to-create-a-file-share.png "Creating an NFS file share using POST REST API")
 
 **Figure 2.** Creating an NFS file share using the POST REST API.
