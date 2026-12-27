@@ -282,8 +282,8 @@ Note: The filter uses **dfs-share-rrd**, matching the file system name specified
 
 The response provides information about the file share, including:
 
-* File share ID or NFS-ID
-* Share path
+* Unique File Share ID
+* NFS share path
 * Access protocol
 * Share state
 * Associated filesystem
