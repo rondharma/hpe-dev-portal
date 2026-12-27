@@ -170,7 +170,11 @@ The HPE GreenLake File Storage REST API provides a `POST` operation for creating
 
 **Request URL:** `{{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares`
 
-#### Configuring the Request Body
+#### Configure the Request Body
+
+For this example, we'll create a file share named dfs-share-rrd with a 300 GiB hard capacity limit and a 200 GiB soft capacity limit.
+
+Use the following JSON request body:
 
 ```json
 {
@@ -184,6 +188,8 @@ The HPE GreenLake File Storage REST API provides a `POST` operation for creating
   "softLimitInBytes": 214748364800
 }
 ```
+
+#### Request Parameters
 
 | **Parameter**      | **Value**       | **Description**                |
 | ------------------ | --------------- | ------------------------------ |
