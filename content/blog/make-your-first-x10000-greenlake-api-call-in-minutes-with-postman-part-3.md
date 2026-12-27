@@ -158,13 +158,13 @@ This allows you to execute File Storage REST API requests using the authenticati
 
 ![move file storage up](/img/move-and-drop-file-storage-under-current-collections.png "Figure 1. Import the file storage REST API json to the current Collections")
 
-**Figure 1.** Import the file storage REST API json to **A HPE REST API for data services Collection**.
+**Figure 1.** Moving the imported file storage REST API folder into the existing **HPE REST API for Data Services collection**.
 
 ### CASE 1: Create an NFS File Share
 
-One of the most common file storage administration tasks is provisioning an NFS file share for applications or servers.
+Creating an NFS file share is a common storage administration task when applications or servers require shared access to data.
 
-The File Storage REST API provides a POST operation for creating file shares.
+The HPE GreenLake File Storage REST API provides a *POST* operation for creating file shares.
 
 **Method:** `POST`
 
