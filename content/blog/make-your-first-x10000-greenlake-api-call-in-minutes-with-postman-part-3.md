@@ -301,19 +301,44 @@ As shown in Figure 4, the newly created file share's unique identifier is highli
 
 ### CASE 3: Delete an Existing File Share
 
-When a file share is no longer required, administrators can remove its share configuration using the `DELETE` operation. This operation can only be performed when there is no contents under the deleted file-share. This DELETE API is available under file-storage -> v1alpha1 -> devtype7-storage-systems -> {systemId} -> file-shares -> {filesShareId}
+When a file share is no longer required, you can remove it using the DELETE REST API operation `DELETE` REST API operation. 
+
+When a file share is no longer required, you can remove it using the DELETE REST API operation.
+
+For this example, we'll use the **File Share ID** retrieved in Case 2.
 
 **Method:** `DELETE`
 
 **Request URL:** `{{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares/:fileShareId`
 
-Before executing this operation:
+#### Execute the DELETE Operation
 
-1. Confirm that the correct file share has been selected.
-2. Verify that no applications or clients depend on the share.
-3. Execute the `DELETE` request.
-4. Monitor the operation using the `Get task` because this is asynchronous request.
-5. To validate that this file share deleted, execute the Get file shares to list the currently available file shares.
+In Postman, navigate to: **file-storage -> v1alpha1 -> devtype7-storage-systems -> {systemId} -> file-shares -> {filesShareId}**
+
+Follow these steps:
+
+1. Select the `DELETE` operation.
+2. Enter the target X10000 `systemId`.
+3. Enter the `fileShareId` retrieved in Case 2.
+4. Verify that the selected file share is the intended deletion target.
+5. Confirm that the file share is no longer in use and meets the API's deletion requirements.
+6. Click `Send` to submit the deletion request.
+
+**Important:** The `DELETE` operation may also remove the underlying file system when the `delete-filesystem` parameter is enabled. Review this setting carefully before submitting the request.
+
+#### Verify File Share Deletion
+
+File share deletion is an asynchronous operation.
+
+To verify completion:
+
+1. Retrieve the task identifier returned by the `DELETE` operation.
+2. Use the `GET` Tasks REST API introduced earlier to monitor the operation.
+3. Confirm that the task completed successfully.
+4. Execute the `GET File Shares` operation from Case 2.
+5. Verify that the deleted file share no longer appears in the returned list.
+
+Figure 5 demonstrates the DELETE operation in Postman.
 
 ![Discovering File Shares](/img/post-delete-of-the-existing-filesystemid.png " X10000 File share discovery")
 
