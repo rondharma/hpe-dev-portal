@@ -280,7 +280,7 @@ Note: The filter uses **dfs-share-rrd**, matching the file system name specified
 4. Click `Send` to execute the request.
 5. Locate the `id` field in the JSON response.
 
-The response includes information about existing file shares, such as:
+The response provides information about the file share, including:
 
 * File share ID or NFS-ID
 * Share path
@@ -289,13 +289,15 @@ The response includes information about existing file shares, such as:
 * Associated filesystem
 * Client access configuration
 
-The API supports [filtering, sorting, and pagination](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public/openapi/file-storage-public-v1alpha1/file-storage-api/file-shares/devicetype7fileshareslistbysystemid) to help administrators locate a specific file share.
+The API also supports [filtering, sorting, and pagination](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public/openapi/file-storage-public-v1alpha1/file-storage-api/file-shares/devicetype7fileshareslistbysystemid) to simplify file share discovery.
+
+As shown in Figure 4, the newly created file share's unique identifier is highlighted in the JSON response.
+
+**Record this File Share ID**, as it will be used in Case 3.
 
 ![Discovering File Shares](/img/get-to-discover-file-id-of-newly-created-fileshare.png "Figure 4. X10000 File share discovery")
 
 **Figure 4.** Discovering existing X10000 file shares using the GET REST API.
-
-The file share `Id` for the newly created file system is shown at the third line from as highlighted in **Figure 4**. This file share ID would be referenced for CASE no 3 below.
 
 ### CASE 3: Delete an Existing File Share
 
