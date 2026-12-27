@@ -245,21 +245,29 @@ Figure 3 shows the task monitoring response after the file share creation operat
 
 **Figure 3.** Monitoring the asynchronous file share creation task.
 
-### CASE 2: Discover The created File Share
+### CASE 2: Discover the Newly Created File Share
 
-To perform further operation on the newly created File Share, you will need to figure out the fileshare Id associated with the new File Share. The REST API required to retrieve this information is: 
+After creating the file share, the next step is to retrieve its unique **File Share ID**.
+
+This identifier is required for subsequent REST API operations, such as retrieving file share details or deleting the share.
+
+The following GET operation retrieves information about file shares associated with a specific X10000 system.
 
 **Method:** `GET`
 
 **Request URL:** `{{baseUrl}}/file-storage/v1alpha1/devtype7-storage-systems/:systemId/file-shares`
 
-In Postman find this API by browsing from file-storage folder -> v1alpha1 -> devtype7-storage-systems -> {systemId} -> file-shares. Highlight it by left clicking in order to configure the following parameters:
+#### Configure the Request in Postman
 
-| **Parameter**      | **Example value**                                                  | **Description**                                          |
-| ------------------ | ------------------------------------------------------------------ | -------------------------------------------------------- |
-| `systemId`         | `X10000 Serial Number`                                             | Identifies the storage system                            |
-| `select`           | `id,path,state,ipRestricted,protocol,endPoint,SystemId,fileSystem` | List of fields for display                               |
-| `filter`           | `filesystem.name eq dfs-rrd-share`                                 | sort the response based on field path in ascending order |
+In the Collections panel, navigate to: file-storage → v1alpha1 → devtype7-storage-systems → {systemId} → file-shares
+
+Select the `GET` operation and configure the required parameters.
+
+| **Parameter**        | **Example value**                                                  | **Description**                                          |
+| -------------------- | ------------------------------------------------------------------ | -------------------------------------------------------- |
+| `systemId`           | `X10000 Serial Number`                                             | Identifies the storage system                            |
+| `select`             | `id,path,state,ipRestricted,protocol,endPoint,SystemId,fileSystem` | List of fields for display                               |
+| `filter`             | `filesystem.name eq dfs-rrd-share`                                 | sort the response based on field path in ascending order |
 
 Click `Send` to execute the request.
 
