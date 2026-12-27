@@ -231,15 +231,15 @@ To verify that the operation completes successfully, we'll reuse the task monito
 
 **Request URL:** `{{oldUrl}}/api/v1/tasks/:id`
 
-To verify completion:
+Follow these steps:
 
-1. Execute the `POST` request.
-2. Retrieve the `task URI` from the response's Location header.
-3. Use the task monitoring REST API configured in Part 2, where applicable.
-4. Verify that the operation completed successfully.
-5. Proceed to Case 2 to discover the newly created file share.
+1. Execute the file share creation request.
+2. Retrieve the task URI from the response's Location header.
+3. Use the task monitoring REST API to check the operation's progress.
+4. Continue checking until the task reaches a completed state.
+5. Verify that the task completed successfully before proceeding.
 
-
+Figure 3 shows the task monitoring response after the file share creation operation completes.
 
 ![Status check for NFS creation](/img/get-task-api-for-post-create-nfs-share-status.png "Task to validate completion of NFS creation")
 
