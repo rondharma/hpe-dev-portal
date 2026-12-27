@@ -201,21 +201,25 @@ Use the following JSON request body:
 **Note:** 
 
 * The wildcard * allows unrestricted client access. For production environments, consider restricting access to specific IP addresses or hostnames.
-* The published API schema requires filesystemName and supports an accessClients array for specifying a number of clients that can access the share.
+* The published API schema requires `filesystemName` and supports an `accessClients` array for specifying a number of clients that can access the share.
 * The client access configuration accepts IP addresses, hostnames, and supported wildcard patterns.
 
 For this example, I'll create a new file-share with name: `dfs-share-rrd`
 
-#### In Postman:
+#### Execute the Request in Postman
 
-1. Select the `Body` tab.
-2. Select `raw`.
-3. Choose `JSON` as the content type.
-4. Populate the request body using the properties defined in the imported API specification.
-5. Specify the filesystem name and authorized NFS clients.
-6. Click `Send` as shown in **Figure 2**.
+1. Select the POST operation for creating a file share.
+2. Enter the required systemId identifying the target X10000 system.
+3. Open the Body tab.
+4. Select raw and choose JSON as the content type.
+5. Enter the JSON request body shown above.
+6. Click Send to submit the request.
 
-#### Verifying File Share Creation
+![Create NFS](/img/post-body-to-create-a-file-share.png "Creating an NFS file share using POST REST API")
+
+**Figure 2.** Creating an NFS file share using the POST REST API.
+
+#### Verify File Share Creation
 
 File share creation is an asynchronous operation, which requires a special REST API that is introduced in the Part 2 of this series of blog postings. 
 
@@ -231,9 +235,7 @@ To verify completion:
 4. Verify that the operation completed successfully.
 5. Proceed to Case 2 to discover the newly created file share.
 
-![Create NFS](/img/post-body-to-create-a-file-share.png "Creating an NFS file share using POST REST API")
 
-**Figure 2.** Creating an NFS file share using the POST REST API.
 
 ![Status check for NFS creation](/img/get-task-api-for-post-create-nfs-share-status.png "Task to validate completion of NFS creation")
 
