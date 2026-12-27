@@ -269,6 +269,8 @@ Select the `GET` operation and configure the required parameters.
 | `select`             | `id,path,state,ipRestricted,protocol,endPoint,SystemId,fileSystem` | List of fields for display                               |
 | `filter`             | `filesystem.name eq dfs-rrd-share`                                 | sort the response based on field path in ascending order |
 
+Note: The filter uses **dfs-share-rrd**, matching the file system name specified in Case 1.
+
 Click `Send` to execute the request.
 
 The response includes information about existing file shares, such as:
