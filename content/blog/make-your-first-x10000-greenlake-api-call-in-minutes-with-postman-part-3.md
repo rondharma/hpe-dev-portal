@@ -266,8 +266,9 @@ Select the `GET` operation and configure the required parameters.
 | **Parameter**        | **Example value**                                                  | **Description**                                          |
 | -------------------- | ------------------------------------------------------------------ | -------------------------------------------------------- |
 | `systemId`           | `X10000 Serial Number`                                             | Identifies the storage system                            |
-| `select`             | `id,path,state,ipRestricted,protocol,endPoint,SystemId,fileSystem` | List of fields for display                               |
-| `filter`             | `filesystem.name eq dfs-rrd-share`                                 | sort the response based on field path in ascending order |
+| `select`             | `id,path,state,ipRestricted,protocol,endPoint,SystemId,fileSystem` | Specifies the fields returned in the response                            |
+| `filter`             | `filesystem.name eq dfs-rrd-share`        | Filters the results by file system name                                        |
+| `sort`               | `path asc`                                | Sorts the results by share path in ascending order                           |
 
 Note: The filter uses **dfs-share-rrd**, matching the file system name specified in Case 1.
 
