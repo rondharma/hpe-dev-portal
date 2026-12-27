@@ -259,7 +259,7 @@ The following GET operation retrieves information about file shares associated w
 
 #### Configure the Request in Postman
 
-In the Collections panel, navigate to: file-storage → v1alpha1 → devtype7-storage-systems → {systemId} → file-shares
+In the Collections panel, navigate to: **file-storage → v1alpha1 → devtype7-storage-systems → {systemId} → file-shares.**
 
 Select the `GET` operation and configure the required parameters.
 
