@@ -163,7 +163,7 @@ This allows you to execute File Storage REST API requests using the authenticati
 
 **Figure 1.** Moving the imported file storage REST API folder into the existing **HPE REST API for Data Services collection**.
 
-Required Permissions for file storage API is documented in developer.greenlake.hpe.com:
+Required permissions for file storage API is documented in developer.greenlake.hpe.com:
 [https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public#required-permissions.](https://developer.greenlake.hpe.com/docs/greenlake/services/file-storage/public#required-permissions)
 
 ### CASE 1: Create an NFS File Share
