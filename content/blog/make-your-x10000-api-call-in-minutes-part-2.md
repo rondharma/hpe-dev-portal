@@ -537,10 +537,10 @@ In **Part 2**, I extended those capabilities to explore HPE Alletra Storage MP X
 
 In **Part 3**, I extended those capabilities to explore HPE Alletra Storage MP X10000 File Storage APIs, demonstrating how to:
 
-* Create and configure file share with the required access control and capacity limit.
-* List the existing file shares using proper filtering.
-* Delete the identified file share.
-* Retrieve historical file system capacity metrics to monitor storage consumption and investigate capacity trends.
+* Create and configure a S3 bucket, configure the bucket policy setting, and the quota.
+* Create the access policy that can be applied against X10000 buckets.
+* Create the S3 user for accessing the X10000 buckets.
+* Retrieve historical object performance metrics to monitor and investigate performance trends.
 
 These examples demonstrate how HPE GreenLake APIs provide a consistent, programmatic 
 interface for managing object storage resources.
