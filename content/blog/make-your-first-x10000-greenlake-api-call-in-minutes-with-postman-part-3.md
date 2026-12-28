@@ -418,7 +418,12 @@ Figure 7 shows an example of retrieving historical file system capacity metrics.
 
 ## Conclusion
 
-In Part 3 of this blog series, we explored how to use HPE GreenLake REST APIs with Postman to manage file shares and retrieve historical filesystem capacity metrics for HPE Alletra Storage MP X10000.
+In Part 3, I extended those capabilities to explore HPE Alletra Storage MP X10000 File Storage APIs, demonstrating how to:
+
+Create and configure file share with the required access control and capacity limit.
+List the existing file shares using proper filtering.
+Delete the identified file share.
+Retrieve historical file system capacity metrics to monitor storage consumption and investigate capacity trends.
 
 Through practical examples, I demonstrated how to create and discover file shares, identify their associated file systems, and retrieve historical capacity information. These operations illustrate how REST APIs simplify storage management and provide programmatic access to valuable operational data.
 
