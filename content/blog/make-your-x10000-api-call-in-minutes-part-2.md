@@ -535,10 +535,12 @@ In **Part 1**, I established authentication using OAuth 2.0 client credentials, 
 
 In **Part 2**, I extended those capabilities to explore HPE Alletra Storage MP X10000 Object Storage APIs, demonstrating how to:
 
-* Create and configure S3 buckets with storage protection settings.
-* Manage bucket access policies to control access to stored objects.
-* Create and manage S3 IAM users for application access.
-* Retrieve historical bucket performance metrics to monitor storage activity and investigate performance trends.
+In **Part 3**, I extended those capabilities to explore HPE Alletra Storage MP X10000 File Storage APIs, demonstrating how to:
+
+* Create and configure file share with the required access control and capacity limit.
+* List the existing file shares using proper filtering.
+* Delete the identified file share.
+* Retrieve historical file system capacity metrics to monitor storage consumption and investigate capacity trends.
 
 These examples demonstrate how HPE GreenLake APIs provide a consistent, programmatic 
 interface for managing object storage resources.
