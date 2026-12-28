@@ -133,7 +133,7 @@ With the Object Service REST API configured, I'm ready to explore bucket creatio
 
 **Figure 1.** Setup of the Postman collection for X10000 object storage API
 
-Required Permissions for object service is documented in developer.greenlake.hpe.com: <https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public#required-permissions>
+Required permissions for object service API is documented in developer.greenlake.hpe.com: <https://developer.greenlake.hpe.com/docs/greenlake/services/object-storage/public#required-permissions>
 
 ### Configuring Additional REST API Requests for Asynchronous Operations (POST/PUT/PATCH/DELETE)
 
